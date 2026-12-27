@@ -5,7 +5,7 @@ title: "Thoughts on Dune III"
 
 # Thoughts on Dune III
 
-*Reflections on the messiah critique, and Hans Zimmer’s score in the conclusion of Denis Villeneuve’s trilogy.*
+*Reflections on the messiah critique and Hans Zimmer’s score in the conclusion of Denis Villeneuve’s trilogy.*
 
 ***
 
@@ -19,7 +19,7 @@ In everyday life, a large proportion of people are, to a very large extent, copi
 
 If the storytelling had been similar to that in most other films, or even similar to my expectations before seeing the film, my impression of the film would most likely have corresponded to this encounter with the “basic human.” So, at the very least, the fact that the film didn’t live up to expectations is what made it quite good after all.
 
-Furthermore, Hans Zimmer’s score did not disappoint once again. Among other tracks, “Desert Chant” evoked the same sense of community that one of my all-time favorites by Zimmer, “Now We Are Free” from *Gladiator*, creates. Ironically, the very title “Now We Are Free” carries the same theme as *Dune III* as a whole. However, the sense of longing that “Now We Are Free” evokes is more closely captured by the *Dune II* score, “A Time of Quiet Between the Storms.”
+Furthermore, Hans Zimmer’s score did not disappoint once again. Among other tracks, “Desert Chant” evoked the same sense of community that one of my all-time favorites by Zimmer, “Now We Are Free” from *Gladiator*, creates. Ironically, the very title “Now We Are Free” carries the same theme as *Dune III* as a whole. However, the sense of longing that “Now We Are Free” evokes is more closely captured by a track from the *Dune II* score, “A Time of Quiet Between the Storms.”
 
 The score for *Dune III* did not aim to evoke the same kind of happy longing, yearning, and joy as in the earlier films, especially *Dune II*. With a few exceptions, nearly every track sought to create an atmosphere of horror and hatred rather than the sincere love embodied, for example, by “A Time of Quiet Between the Storms.” In my opinion, even “Broken Family,” despite its peaceful nature, represents a longing rooted in hatred rather than anything related to happiness. Of course, the theme of these songs perfectly supports what the film’s narrative conveys: a charismatic leader and friend has been replaced by an oppressor and an enemy.
 
